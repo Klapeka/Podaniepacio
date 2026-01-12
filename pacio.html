@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Podanie o Duo – League of Legends</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e5e7eb;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            background: #020617;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.6);
+        }
+        h1 {
+            text-align: center;
+            color: #38bdf8;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border-radius: 6px;
+            border: none;
+            background: #1e293b;
+            color: #e5e7eb;
+        }
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        button {
+            margin-top: 25px;
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            background: #38bdf8;
+            color: #020617;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background: #0ea5e9;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Podanie o Duo – League of Legends</h1>
+        <!-- Formularz wysyłający na maila przez Formspree -->
+      <form action="https://formspree.io/f/xzddbbzj" method="POST">
+            <label for="nick">Nick w grze</label>
+            <input type="text" id="nick" name="nick" placeholder="Twój nick w LoL" required>
+
+            <label for="rank">Aktualna ranga</label>
+            <select id="rank" name="rank" required>
+                <option value="">-- Wybierz rangę --</option>
+                <option>Iron</option>
+                <option>Bronze</option>
+                <option>Silver</option>
+                <option>Gold</option>
+                <option>Platinum</option>
+                <option>Emerald</option>
+                <option>Diamond</option>
+                <option>Master+</option>
+            </select>
+
+            <label for="role">Main rola</label>
+            <select id="role" name="role" required>
+                <option value="">-- Wybierz rolę --</option>
+                <option>Top</option>
+                <option>Jungle</option>
+                <option>Mid</option>
+                <option>ADC</option>
+                <option>Support</option>
+            </select>
+
+            <label for="champions">Main championi</label>
+            <input type="text" id="champions" name="champions" placeholder="np. Yasuo, Ahri, Jinx">
+
+            <label for="age">Wiek</label>
+            <input type="number" id="age" name="age" min="10" max="99">
+
+            <label for="about">Dlaczego chcesz grać duo?</label>
+            <textarea id="about" name="about" placeholder="Napisz coś o sobie, styl gry, komunikacja itd."></textarea>
+
+            <label for="discord">Discord (opcjonalnie)</label>
+            <input type="text" id="discord" name="discord" placeholder="nick#1234">
+
+            <button type="submit">Wyślij podanie</button>
+        </form>
+        <div class="footer">
+            © 2026 Duo Queue – League of Legends
+        </div>
+    </div>
+</body>
+</html>
